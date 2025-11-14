@@ -1,0 +1,356 @@
+/* BookDetails.css */
+
+.book-detail {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    animation: slideIn 0.3s ease-out;
+    width: 100%;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.book-detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.btn-back {
+    color: black;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-back:hover {
+    transform: translateX(-3px);
+}
+
+.book-detail-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-edit {
+    background-color: #027373;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+}
+
+.btn-edit:hover {
+    background-color: #025a5a;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(2, 115, 115, 0.3);
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+}
+
+.btn-delete:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+.book-detail-content {
+    background: #F2F2F2;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    min-height: 600px;
+}
+
+/* TITRE DU LIVRE - GRAND ET CENTRÉ */
+.book-detail-title {
+    text-align: left;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #027373;
+}
+
+.book-detail-title h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: black;
+    margin: 0;
+}
+
+/* SECTION COUVERTURE + INFOS */
+.book-detail-cover-info {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+/* COUVERTURE DU LIVRE */
+.book-detail-cover {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.book-cover-placeholder {
+    width: 280px;
+    height: 400px;
+    background: black;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.book-cover-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* INFORMATIONS PRINCIPALES */
+.book-detail-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.info-item {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s;
+}
+
+.info-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(2, 115, 115, 0.15);
+}
+
+.info-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #027373;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.info-value {
+    display: block;
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: #333;
+}
+
+/* DESCRIPTION */
+.book-detail-description {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.book-detail-description h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #027373;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.book-detail-description p {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    color: #555;
+    text-align: justify;
+}
+
+/* RESPONSIVE TABLETTE */
+@media (max-width: 992px) {
+    .book-detail {
+        padding: 20px;
+    }
+
+    .book-detail-content {
+        padding: 30px;
+    }
+
+    .book-detail-title h1 {
+        font-size: 2rem;
+    }
+
+    .book-detail-cover-info {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .book-cover-placeholder {
+        width: 240px;
+        height: 340px;
+        margin: 0 auto;
+    }
+
+    .book-detail-info {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px) {
+    .book-detail {
+        padding: 15px;
+    }
+
+    .book-detail-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .book-detail-actions {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .btn-back,
+    .btn-edit,
+    .btn-delete {
+        flex: 1;
+        padding: 0.75rem 1rem;
+    }
+
+    .book-detail-content {
+        padding: 25px;
+    }
+
+    .book-detail-title h1 {
+        font-size: 1.75rem;
+    }
+
+    .book-cover-placeholder {
+        width: 200px;
+        height: 290px;
+    }
+
+    .book-detail-info {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .info-item {
+        padding: 15px;
+    }
+
+    .info-value {
+        font-size: 1rem;
+    }
+
+    .book-detail-description {
+        padding: 20px;
+    }
+
+    .book-detail-description h3 {
+        font-size: 1.25rem;
+    }
+
+    .book-detail-description p {
+        font-size: 1rem;
+    }
+}
+
+/* RESPONSIVE TRÈS PETIT ÉCRAN */
+@media (max-width: 480px) {
+    .book-detail {
+        padding: 10px;
+    }
+
+    .book-detail-content {
+        padding: 15px;
+    }
+
+    .book-detail-title h1 {
+        font-size: 1.5rem;
+        letter-spacing: 0.5px;
+    }
+
+    .book-cover-placeholder {
+        width: 170px;
+        height: 250px;
+    }
+
+    .book-cover-placeholder::before {
+        font-size: 4rem;
+    }
+
+    .btn-back,
+    .btn-edit,
+    .btn-delete {
+        font-size: 0.875rem;
+        padding: 0.625rem 0.875rem;
+    }
+
+    .info-item {
+        padding: 12px;
+    }
+
+    .info-label {
+        font-size: 0.8125rem;
+    }
+
+    .info-value {
+        font-size: 0.9375rem;
+    }
+
+    .book-detail-description {
+        padding: 15px;
+    }
+
+    .book-detail-description h3 {
+        font-size: 1.125rem;
+    }
+
+    .book-detail-description p {
+        font-size: 0.9375rem;
+        line-height: 1.6;
+    }
+}

@@ -1,0 +1,359 @@
+/* BookEdit.css */
+
+.book-edit {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    animation: slideIn 0.3s ease-out;
+    width: 100%;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.book-edit-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.book-edit-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-cancel-save {
+    color: black;
+    border: none;
+    background: none;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-cancel-save:hover {
+    text-decoration: underline;
+    transform: translateX(-3px);
+}
+
+.btn-save {
+    background-color: #027373;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+}
+
+.btn-save:hover {
+    background-color: #025a5a;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(2, 115, 115, 0.3);
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+}
+
+.btn-delete:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+.book-edit-content {
+    background: #F2F2F2;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    min-height: 600px;
+}
+
+/* TITRE DE LA PAGE */
+.book-edit-title {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #027373;
+}
+
+.book-edit-title h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* FORMULAIRE */
+.book-edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* COUVERTURE + INFOS */
+.book-edit-cover-info {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+}
+
+/* ZONE COUVERTURE */
+.book-edit-cover {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.book-cover-placeholder {
+    width: 280px;
+    height: 400px;
+    background: black;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.book-cover-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.upload-icon {
+    font-size: 4rem;
+    margin-bottom: 15px;
+    opacity: 0.5;
+}
+
+.upload-text {
+    color: black;
+    font-size: 0.9375rem;
+    text-align: center;
+    padding: 0 20px;
+    opacity: 0.8;
+}
+
+.upload-hint {
+    font-size: 0.75rem;
+    color: black;
+    margin-top: 8px;
+}
+
+/* GRID DES INFOS */
+.book-edit-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* CHAMPS DE FORMULAIRE */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #027373;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #027373;
+    box-shadow: 0 0 0 3px rgba(2, 115, 115, 0.1);
+}
+
+/* DESCRIPTION */
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+    font-family: inherit;
+    line-height: 1.6;
+}
+
+/* NOTE INFORMATIVE */
+.form-note {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    color: #856404;
+    grid-column: 1 / -1;
+}
+
+/* RESPONSIVE TABLETTE */
+@media (max-width: 992px) {
+    .book-edit {
+        padding: 20px;
+    }
+
+    .book-edit-content {
+        padding: 30px;
+    }
+
+    .book-edit-title h2 {
+        font-size: 1.75rem;
+    }
+
+    .book-edit-cover-info {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .book-cover-placeholder {
+        width: 240px;
+        height: 340px;
+        margin: 0 auto;
+    }
+
+    .book-edit-info {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px) {
+    .book-edit {
+        padding: 15px;
+    }
+
+    .book-edit-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .book-edit-actions {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .btn-cancel,
+    .btn-save,
+    .btn-delete {
+        flex: 1;
+        padding: 0.75rem 1rem;
+    }
+
+    .book-edit-content {
+        padding: 25px;
+    }
+
+    .book-edit-title h2 {
+        font-size: 1.5rem;
+    }
+
+    .book-cover-placeholder {
+        width: 200px;
+        height: 290px;
+    }
+
+    .book-edit-info {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .book-edit-form > .form-group:first-child input {
+        font-size: 1.25rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px 14px;
+        font-size: 0.95rem;
+    }
+}
+
+/* RESPONSIVE TRÈS PETIT ÉCRAN */
+@media (max-width: 480px) {
+    .book-edit {
+        padding: 10px;
+    }
+
+    .book-edit-content {
+        padding: 15px;
+    }
+
+    .book-edit-title h2 {
+        font-size: 1.25rem;
+    }
+
+    .book-edit-form > .form-group:first-child input {
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+
+    .book-cover-placeholder {
+        width: 170px;
+        height: 250px;
+    }
+
+    .upload-icon {
+        font-size: 3rem;
+    }
+
+    .btn-cancel,
+    .btn-save,
+    .btn-delete {
+        font-size: 0.875rem;
+        padding: 0.625rem 0.875rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+}

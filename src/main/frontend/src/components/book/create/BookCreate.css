@@ -1,0 +1,395 @@
+/* BookCreate.css */
+
+.book-create {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    animation: slideIn 0.3s ease-out;
+    width: 100%;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.book-create-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.btn-back {
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: none;
+    background: none;
+    transition: all 0.3s;
+    color: #027373;
+}
+
+.btn-back:hover {
+    text-decoration: underline;
+    transform: translateX(-5px);
+}
+
+.book-create-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.book-create-content {
+    background: #F2F2F2;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    min-height: 600px;
+}
+
+/* TITRE DE LA PAGE */
+.book-create-title {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.book-create-title h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.book-create-title p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* FORMULAIRE */
+.book-create-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* CHAMP TITRE HIGHLIGHT */
+.form-group.highlight {
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #027373;
+}
+
+.form-group.highlight label {
+    font-size: 1rem;
+    color: #027373;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.form-group.highlight input {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    border: 2px solid #027373;
+    border-radius: 8px;
+    background: white;
+    transition: all 0.2s;
+}
+
+.form-group.highlight input:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(2, 115, 115, 0.15);
+}
+
+/* GRID COUVERTURE + INFOS */
+.book-create-cover-info {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+}
+
+.book-create-cover {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.book-cover-placeholder {
+    width: 280px;
+    height: 400px;
+    background: black;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.upload-placeholder {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.upload-icon {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.upload-placeholder p {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.upload-placeholder small {
+    font-size: 0.875rem;
+    opacity: 0.8;
+}
+
+/* GRID POUR LES CHAMPS */
+.book-create-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    align-content: start;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.75rem;
+    color: #027373;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: white;
+    transition: all 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #027373;
+    box-shadow: 0 0 0 3px rgba(2, 115, 115, 0.1);
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.6;
+    font-family: inherit;
+}
+
+.form-hint {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.875rem;
+    color: #666;
+    font-style: italic;
+}
+
+/* NOTE INFORMATIVE */
+.form-note {
+    margin-top: 16px;
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    color: #856404;
+    grid-column: 1 / -1;
+}
+
+.required-note {
+    color: #666;
+    font-size: 0.875rem;
+    font-style: italic;
+}
+
+/* BOUTONS */
+.btn-cancel,
+.btn-save {
+    border: none;
+    border-radius: 8px;
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+}
+
+.btn-cancel {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-cancel:hover {
+    background-color: #5a6268;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+
+.btn-save {
+    background-color: #027373;
+    color: white;
+}
+
+.btn-save:hover {
+    background-color: #025a5a;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(2, 115, 115, 0.3);
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 1024px) {
+    .book-create {
+        padding: 25px;
+    }
+
+    .book-create-cover-info {
+        grid-template-columns: 250px 1fr;
+        gap: 30px;
+    }
+
+    .book-cover-placeholder {
+        width: 220px;
+        height: 310px;
+    }
+
+    .book-create-info {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px) {
+    .book-create {
+        padding: 15px;
+    }
+
+    .book-create-content {
+        padding: 20px;
+    }
+
+    .book-create-title h2 {
+        font-size: 1.5rem;
+    }
+
+    .book-create-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    .book-create-actions {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .btn-cancel,
+    .btn-save {
+        flex: 1;
+        padding: 0.75rem 1rem;
+    }
+
+    .book-create-cover-info {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .book-cover-placeholder {
+        width: 180px;
+        height: 260px;
+        margin: 0 auto;
+    }
+
+    .book-create-info {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .form-group.highlight input {
+        font-size: 1.25rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px 14px;
+        font-size: 0.95rem;
+    }
+}
+
+/* RESPONSIVE TRÈS PETIT ÉCRAN */
+@media (max-width: 480px) {
+    .book-create {
+        padding: 10px;
+    }
+
+    .book-create-content {
+        padding: 15px;
+    }
+
+    .book-create-title h2 {
+        font-size: 1.25rem;
+    }
+
+    .form-group.highlight {
+        padding: 15px;
+    }
+
+    .form-group.highlight input {
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+
+    .book-cover-placeholder {
+        width: 150px;
+        height: 220px;
+    }
+
+    .upload-icon {
+        font-size: 3rem;
+    }
+
+    .btn-cancel,
+    .btn-save {
+        font-size: 0.875rem;
+        padding: 0.625rem 0.875rem;
+    }
+}
